@@ -1,0 +1,31 @@
+{
+  "shopName": "MyFlavourShop",
+  "tagline": "Éveillez les sens",
+  "hero": {
+    "title": "MyFlavourShop",
+    "subtitle": "Éveillez les sens",
+    "ctaText": "Découvrir les produits",
+    "ctaLink": "/products"
+  },
+  "about": {
+    "title": "Notre boutique",
+    "content": "MyFlavourShop naît de l'envie de réveiller le goût et l'odorat au quotidien. Nous sélectionnons épices, thés, coffees et créations aromatiques pour que chaque moment soit une petite aventure sensorielle. Qualité, traçabilité et plaisir : voilà ce que nous mettons dans votre panier."
+  },
+  "whyUs": {
+    "title": "Pourquoi nous choisir",
+    "items": [
+      { "title": "Sélection soignée", "text": "Des produits choisis pour leur qualité et leur originalité." },
+      { "title": "Livraison soignée", "text": "Emballages adaptés pour préserver arômes et saveurs." },
+      { "title": "Conseil personnalisé", "text": "Une équipe passionnée pour vous guider selon vos envies." }
+    ]
+  },
+  "contact": {
+    "title": "Nous contacter",
+    "label": "Écrivez-nous sur WhatsApp",
+    "phone": "+221781926337",
+    "waLink": "https://wa.me/221781926337"
+  },
+  "nav": { "home": "Accueil", "products": "Produits", "cart": "Panier" },
+  "featuredProductsTitle": "À découvrir",
+  "allProductsLink": "Voir tout le catalogue"
+}

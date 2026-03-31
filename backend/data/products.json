@@ -1,0 +1,70 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Thé Épices d'Orient",
+      "slug": "the-epices-orient",
+      "price": 12.90,
+      "image": "https://images.unsplash.com/photo-1563822249369-646703aee0e6?w=400&h=400&fit=crop",
+      "description": "Mélange de thé noir, cannelle, cardamome et clou de girofle.",
+      "longDescription": "Notre thé Épices d'Orient vous transporte en un instant. Un mélange de thé noir premium, cannelle, cardamome et clou de girofle pour des pauses réconfortantes.",
+      "category": "Thés",
+      "featured": true
+    },
+    {
+      "id": 2,
+      "name": "Café Grain Éthiopie",
+      "slug": "cafe-grain-ethiopie",
+      "price": 14.50,
+      "image": "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop",
+      "description": "Café en grain 100% arabica, notes fruitées et florales.",
+      "longDescription": "Un café en grain 100% arabica d'Éthiopie, torréfaction moyenne. Notes fruitées et florales pour un réveil en douceur.",
+      "category": "Cafés",
+      "featured": true
+    },
+    {
+      "id": 3,
+      "name": "Curry Madras",
+      "slug": "curry-madras",
+      "price": 8.90,
+      "image": "https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?w=400&h=400&fit=crop",
+      "description": "Curry indien traditionnel, équilibré et aromatique.",
+      "longDescription": "Notre curry Madras réunit coriandre, cumin, curcuma, piment et fenouil. Idéal pour légumes, viandes et plats en sauce.",
+      "category": "Épices",
+      "featured": true
+    },
+    {
+      "id": 4,
+      "name": "Infusion Verveine-Citron",
+      "slug": "infusion-verveine-citron",
+      "price": 6.50,
+      "image": "https://images.unsplash.com/photo-1597318181409-cf64d0b5d8a2?w=400&h=400&fit=crop",
+      "description": "Verveine et zestes de citron, sans théine.",
+      "longDescription": "Infusion douce à la verveine et au citron, sans théine. Parfaite en fin de journée pour se détendre.",
+      "category": "Infusions",
+      "featured": false
+    },
+    {
+      "id": 5,
+      "name": "Cannelle Moulue",
+      "slug": "cannelle-moulee",
+      "price": 5.90,
+      "image": "https://images.unsplash.com/photo-1510693766741-a4d2d2c02551?w=400&h=400&fit=crop",
+      "description": "Cannelle de Ceylan moulue, 50 g.",
+      "longDescription": "Cannelle de Ceylan moulue, plus douce et subtile que la casse. Pour pâtisseries, boissons chaudes et plats sucrés-salés.",
+      "category": "Épices",
+      "featured": false
+    },
+    {
+      "id": 6,
+      "name": "Chocolat Piment",
+      "slug": "chocolat-piment",
+      "price": 9.90,
+      "image": "https://images.unsplash.com/photo-1511381939415-e44015466834?w=400&h=400&fit=crop",
+      "description": "Tablette chocolat noir et piment d'Espelette.",
+      "longDescription": "Tablette de chocolat noir 70% cacao avec une touche de piment d'Espelette. Un mariage surprenant et réconfortant.",
+      "category": "Chocolats",
+      "featured": true
+    }
+  ]
+}
