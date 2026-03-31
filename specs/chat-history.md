@@ -82,4 +82,4 @@ Historique des décisions et spécifications issues des échanges sur le projet.
 
 ---
 
-*Dernière mise à jour : intégration Twilio WhatsApp, numéro unique +221781926337, Tailwind confirmé.*
+*Dernière mise à jour : intégration Twilio WhatsApp, numéro unique pour whatsapp, Tailwind confirmé.*
